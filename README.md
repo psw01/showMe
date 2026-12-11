@@ -10,6 +10,12 @@ A hobby project, born out of frustration. On Android, you hit share and the app 
 - **Copy** gets you the raw details.
 - **Save** keeps a share for good, and **History** logs the last few automatically (10 by default, changeable in settings).
 
+<p align="center">
+  <img src="docs/share.png" width="240" alt="An incoming share: action, MIME type, flags and extras in cards, with Save, Copy and Send it on buttons">
+  <img src="docs/history.png" width="240" alt="History screen: keep-last setting, saved shares and recent shares">
+  <img src="docs/detail.png" width="240" alt="A saved record with Save, Copy and Send again buttons and the full report">
+</p>
+
 No Gradle, no Android Studio, no libraries. Build steps are in `AGENTS.md`.
 
 ## License
